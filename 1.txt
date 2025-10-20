@@ -1,0 +1,5 @@
+decesion trees - It works by splitting data based on feature values to create branches that lead to decisions
+
+
+Decision Tree	Predicts outcomes by splitting data recursively
+
